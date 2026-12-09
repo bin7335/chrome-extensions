@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html lang="ko"><head><meta charset="utf-8"><title>안쪽 스크롤 테스트</title>
+<style>
+  html,body{margin:0;height:100%;overflow:hidden;font-family:"Malgun Gothic",sans-serif}
+  header{height:60px;background:#234;color:#fff;display:flex;align-items:center;padding:0 16px}
+  #box{position:absolute;top:60px;left:0;right:0;bottom:0;overflow-y:auto;padding:16px;line-height:2}
+  iframe{width:420px;height:160px;border:2px solid #999}
+</style></head><body>
+<header>학교 알림장 (안쪽 상자만 스크롤되는 사이트 흉내)</header>
+<div id="box">
+  <p>담임 연락처 010-1111-2222 · 오늘 발표는 정하윤, 김민준이 맡았습니다.</p>
+  <iframe id="fr" srcdoc="<body style='font-family:sans-serif;line-height:2'><p>프레임 안: 보호자 이정민 010-3333-4444</p><div style='height:600px'></div><p>프레임 아래: 송지호가 왔어요</p></body>"></iframe>
+  <div style="height:900px"></div>
+  <p>아래쪽: 최유나 학생 010-7777-8888</p>
+</div>
+<script src="../content.js"></script>
+</body></html>
